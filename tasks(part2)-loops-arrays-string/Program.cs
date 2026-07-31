@@ -97,26 +97,112 @@ class Program
         Console.WriteLine("**************************");
 
         //loops q6:Alternating Direction Triangle
-
+        for (int i = 1; i <= n; i++)
+        {//line number 
+            for (int j = 1; j <= i; j++)
+            {
+                if (i % 2 == 0)
+                {
+                    continue;
+                }
+                else
+                {
+                    Console.Write(j);
+                }
+            }
+            if (i % 2 == 0)
+            {
+                for (int k = i; k >= 1; k--)
+                {
+                    Console.Write(k);
+                }
+            }
+            Console.WriteLine();
+        }
 
         Console.WriteLine("**************************");
 
         //loops q7:Hollow Pyramid Numbers
-
+        for (int i = 1; i <= n; i++)
+        {
+            for (int s = 1; s <= n - i; s++)
+            {
+                Console.Write(" ");
+            }
+            for (int j = 1; j <= (2 * i - 1); j++)
+            {
+                if (j == 1 || j == (2 * i - 1) || i == n)
+                {
+                    Console.Write("1");
+                }
+                else
+                {
+                    Console.Write(" ");
+                }
+            }
+            Console.WriteLine();
+        }
 
 
         Console.WriteLine("**************************");
 
         //loops q8:Diagonal Cross Pattern
+        for (int i = 1; i <= n; i++)
+        {
+            for (int j = 1; j <= n; j++)
+            {
+                if (j == i || j == n - i + 1)
+                {
+                    Console.Write(i);
+                }
+                else
+                {
+                    Console.Write(" ");
+                }
+            }
+            Console.WriteLine();
+        }
 
         Console.WriteLine("**************************");
 
         //loops q9:Incremental Blocks
-
+        int count = 1;
+        for (int i = 1; i <= n; i++)
+        {
+            for (int j = 1; j <= i; j++)
+            {
+                Console.Write(count + " ");
+                count++;
+            }
+            Console.WriteLine();
+        }
         Console.WriteLine("**************************");
 
         //loops q10:Pattern with Gaps
+        for (int i = 1; i <= n; i++)
+        {
+            if (i == n)
+            {
+                for (int j = 1; j <= n + 1; j++)
+                {
+                    Console.Write("1");
+                }
+            }
+            else
+            {
+                Console.Write("1");
 
+                for (int s = 1; s <= i - 1; s++)
+                {
+                    Console.Write(" ");
+                }
+
+                Console.Write("1");
+            }
+
+
+            Console.WriteLine();
+        }
         Console.WriteLine("********************************arrays*********************************************");
 
         //q1
